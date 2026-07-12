@@ -1,5 +1,5 @@
 # 💫 About Me:
-B.sc. Computer Science Graduate<br><br>📊 Aspiring Data Analyst passionate about turning data into meaningful insights and solving real-world problems.<br><br>💻 Skilled in: SQL, Python, Power BI, Excel, R, and Data Visualization.<br><br>📈 Hands-on experience building projects like Heart Disease Prediction using R and AgriConnect.<br><br>🤝 Quick learner, enthusiastic team player, and committed to delivering quality work while constantly improving.<br>
+B.sc. Computer Science Graduate<br><br>📊 Aspiring Data Analyst passionate about turning data into meaningful insights and solving real-world problems.<br><br>💻 Skilled in: SQL, Python, Power BI, Excel, R, and Data Visualization.<br><br>📈 Hands-on experience building projects like Heart Disease Prediction using R and.<br><br>🤝 Quick learner, enthusiastic team player, and committed to delivering quality work while constantly improving.<br>
 
 
 ## 🌐 Socials:
